@@ -1,0 +1,21 @@
+cleaning:
+  missing_values:
+    strategy: "auto"  # auto, drop, fill_mean, fill_median, fill_mode, knn
+    threshold: 0.5
+  duplicates:
+    check: true
+    subset: null
+  outliers:
+    method: "iqr"
+    factor: 1.5
+  type_inference:
+    enabled: true
+  string_cleaning:
+    strip_whitespace: true
+    lowercase: false
+    remove_special_chars: false
+  deduplication:
+    fuzzy_threshold: 85
+output:
+  report: true
+  format: "html"
